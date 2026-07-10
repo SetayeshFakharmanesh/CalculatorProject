@@ -7,7 +7,7 @@ namespace CalculatorProject
         static void Main(string[] args)
         {
             Console.WriteLine("===== Simple Calculator =====");
-
+            Console.WriteLine("Created by Setayesh");
             Console.Write("Enter first number: ");
             double num1 = Convert.ToDouble(Console.ReadLine());
 
