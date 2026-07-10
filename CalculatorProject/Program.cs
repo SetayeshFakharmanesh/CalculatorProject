@@ -33,10 +33,25 @@ namespace CalculatorProject
                     Console.WriteLine($"Result = {num1 - num2}");
                     break;
 
-                default:
-                    Console.WriteLine("This operation has not been added yet.");
+                case 3:
+                    Console.WriteLine($"Result = {num1 * num2}");
                     break;
-            }
+
+                case 4:
+                    if (num2 != 0)
+                    {
+                    Console.WriteLine($"Result = {num1 / num2}");
+                    }
+                    else
+                    {
+                    Console.WriteLine("Cannot divide by zero.");
+                    }
+                    break;
+
+                default:
+                    Console.WriteLine("Invalid choice.");
+                    break;
+          }
 
             Console.WriteLine("\nPress any key to exit...");
             Console.ReadKey();
