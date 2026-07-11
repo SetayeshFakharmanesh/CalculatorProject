@@ -1,70 +1,70 @@
 # CalculatorProject
 
-پروژه ماشین حساب (Calculator Project)
+Calculator Project
 
-معرفی پروژه
+Project Overview
 
-این پروژه به عنوان فاز سوم درس مربوطه با هدف آشنایی عملی با فرآیند کار تیمی در Git و GitHub، مدیریت نسخه‌ها (Version Control)، کار با شاخه‌ها (Branches)، ارسال تغییرات از طریق Pull Request و ادغام تغییرات (Merge) انجام شده است.
+This project was developed as the third phase of the course to gain practical experience with teamwork using Git and GitHub, version control, branch management, Pull Requests, and the Merge process.
 
-در این پروژه اعضای گروه بر روی بخش‌های مختلف برنامه همکاری کرده‌اند. کد اولیه پروژه توسط مالک Repository روی شاخه "main" ایجاد شد و سپس سایر بخش‌های پروژه در Branchهای مجزا توسعه یافته و پس از بررسی، از طریق Pull Request در شاخه اصلی ("main") ادغام شدند.
-
----
-
-اعضای گروه و نقش‌ها
-
-۱. ستایش فخارمنش (مدیر Repository و توسعه‌دهنده)
-
-وظایف انجام شده:
-
-- ایجاد Repository اصلی پروژه در GitHub و اتصال آن به محیط Visual Studio
-- طراحی ساختار اولیه برنامه ماشین‌حساب
-- پیاده‌سازی منوی اصلی و دریافت ورودی از کاربر
-- پیاده‌سازی عملیات جمع و تفریق
-- بررسی و مدیریت Pull Requestها و انجام فرآیند Merge تغییرات
-- انجام اصلاحات و تکمیل نهایی پروژه
-
-Branch مربوطه: "main" و "setayesh"
-
-شماره کامیت توسعه اولیه پروژه: "5e98f56"
-
-«کد اولیه پروژه توسط مالک Repository مستقیماً روی شاخه "main" ایجاد شده است؛ بنابراین این بخش دارای Merge Commit جداگانه نیست.»
+In this project, the team members collaborated on different parts of the application. The initial version of the project was created by the repository owner directly on the "main" branch. The remaining features were developed in separate branches and, after review, were merged into the "main" branch through Pull Requests.
 
 ---
 
-۲. سارا میرزاجانی (توسعه‌دهنده همکار)
+Team Members and Responsibilities
 
-وظایف انجام شده:
+1. Setayesh Fakharmanesh (Repository Owner & Developer)
 
-- Clone کردن پروژه از GitHub
-- توسعه پروژه در محیط Local
-- پیاده‌سازی عملیات ضرب و تقسیم
-- مدیریت خطای تقسیم بر صفر
-- اصلاح پیام انتخاب نامعتبر
+Responsibilities:
 
-Branch مربوطه: "sara"
+- Created the main GitHub repository and connected it to Visual Studio.
+- Designed the initial structure of the calculator application.
+- Implemented the main menu and user input.
+- Implemented the addition and subtraction operations.
+- Reviewed and managed Pull Requests and performed the merge process.
+- Applied final improvements and completed the project.
 
-شماره کامیت تغییرات: "bae1e91"
+Branch: "main" and "setayesh"
 
-شماره کامیت ادغام (Merge) در شاخه "main": "399ad6f"
+Initial Development Commit: "5e98f56"
 
-«تغییرات این بخش در Branch "sara" پیاده‌سازی شده و پس از ارسال Pull Request توسط مالک Repository در شاخه "main" ادغام شده است.»
-
----
-
-گزارش فرآیند توسعه با Git و GitHub
-
-مراحل انجام پروژه به شرح زیر بوده است:
-
-1. ایجاد Repository اصلی پروژه توسط مالک مخزن و انجام Push اولیه روی GitHub.
-2. ایجاد Branchهای مجزا برای توسعه بخش‌های مختلف پروژه.
-3. Clone کردن Repository توسط عضو همکار.
-4. توسعه قابلیت‌های اختصاص داده‌شده در Branch مربوط به هر عضو.
-5. ارسال تغییرات به GitHub و ایجاد Pull Request.
-6. بررسی تغییرات توسط مالک Repository و انجام Merge در شاخه "main".
-7. تهیه مستندات پروژه در فایل "README.md" شامل معرفی پروژه، اعضای گروه، نقش هر عضو، Branchهای مورد استفاده و شماره Commitهای مربوطه.
+«The initial version of the project was developed directly on the "main" branch by the repository owner; therefore, this part does not have a separate merge commit.»
 
 ---
 
-نتیجه نهایی
+2. Sarah Mirzajani (Collaborative Developer)
 
-در پایان، تمامی قابلیت‌های ماشین‌حساب شامل عملیات جمع، تفریق، ضرب و تقسیم به همراه مدیریت خطاها در شاخه اصلی ("main") قرار گرفت. همچنین Repository نهایی شامل تاریخچه Commitها، Branchها، Pull Requestها و فایل مستندات "README.md" مطابق با الزامات پروژه آماده تحویل شد.
+Responsibilities:
+
+- Cloned the project from GitHub.
+- Developed the project locally.
+- Implemented the multiplication and division operations.
+- Added division-by-zero error handling.
+- Improved the invalid option message.
+
+Branch: "sara"
+
+Development Commit: "bae1e91"
+
+Merge Commit into "main": "399ad6f"
+
+«The changes were developed in the "sara" branch and were merged into the "main" branch through a Pull Request by the repository owner.»
+
+---
+
+Git & GitHub Workflow
+
+The development process was carried out as follows:
+
+1. The repository owner created the main repository and pushed the initial project to GitHub.
+2. Separate branches were created for each team member.
+3. The collaborator cloned the repository.
+4. Each member implemented their assigned tasks in their own branch.
+5. The changes were pushed to GitHub and submitted through Pull Requests.
+6. The repository owner reviewed and merged the approved changes into the "main" branch.
+7. Project documentation was prepared in the "README.md" file, including the project description, team members, responsibilities, branches, and commit numbers.
+
+---
+
+Final Result
+
+At the end of the development process, all calculator features—including addition, subtraction, multiplication, division, and error handling—were successfully integrated into the "main" branch. The final repository includes the complete commit history, branches, Pull Requests, and the "README.md" documentation in accordance with the project requirements.
